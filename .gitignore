@@ -1,0 +1,55 @@
+# Jai: compiler intermediates and build output.
+.build/
+build/
+build_debug/
+build_release/
+build_tests/
+
+# Native build output, from Jai, MSVC or clang.
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+*.res
+*.rdi
+
+# Visual Studio and RAD Debugger state.
+.vs/
+*.user
+*.suo
+*.raddbg
+*.raddbg_user
+*.raddbg_project
+
+# What running programs leave behind.
+*.log
+*.dmp
+
+# Agent and browser-tool state, local to each machine.
+.claude/settings.local.json
+.claude/worktrees/
+.worktrees/
+.codex/
+.playwright-mcp/
+.playwright-cli/
+
+# Editors.
+*~
+\#*\#
+.#*
+*.sublime-project
+*.sublime-workspace
+.vscode/
+.idea/
+
+# OS litter.
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Credentials never belong here.
+.env
+*.creds
